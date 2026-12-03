@@ -81,3 +81,52 @@ Nuestro objetivo es añadir transferencias interbancarias como una nueva forma d
 - **Otras formas de pago:** No se desarrollará soporte para pagos con tarjeta de crédito/débito, PayPal u otras plataformas.
 - **Control de inventario:** El sistema registrará lo vendido por transferencia, pero no controlará el inventario real ni las compras hechas en efectivo.
 - **Aplicación móvil nativa:** El sistema será estrictamente web, por lo que no se desarrollarán aplicaciones para iOS o Android; el usuario dependerá de su navegador web y conexión a internet.
+
+---
+
+# Descripción de la solución
+
+## Tipo de software
+
+La aplicación se desarrollará como una aplicación web, accesible desde dispositivos móviles.
+
+## Problemática a resolver
+
+La solución busca reducir las pérdidas de ventas ocasionadas por la falta de cambio y los pagos incompletos, permitiendo que los clientes paguen mediante transferencia bancaria por el monto exacto de los productos consumidos.
+
+---
+
+# Distribución de responsabilidades
+
+| Integrante | Responsabilidades |
+| :---- | :---- |
+| **Wilberth Yussef Solís Cruz** | Base de datos, gestión del proyecto y panel de administración |
+| **Daniel Josías Chan Osalde** | Desarrollo del formulario, selección de productos y cálculo de total |
+| **Guillermo de Jesús Canto Dzul** | Diseño de diagramas, documentación y pruebas |
+
+---
+
+# Planificación mediante un cronograma
+
+| Actividad | Semana 1 | Semana 2 | Semana 3 | Semana 4 |
+| :---- | :---: | :---: | :---: | :---: |
+| Análisis y diseño | X |  |  |  |
+| Creación del formulario |  | X |  |  |
+| Creación de la base de datos |  | X |  |  |
+| Integración |  |  | X |  |
+| Pruebas y documentación |  |  |  | X |
+
+---
+
+# Tecnologías utilizadas
+
+* **Acceso al sistema:** Código QR estático para redirección directa desde dispositivos móviles.  
+* **Interfaz de usuario (Frontend):** Formulario web basado en **Google Forms** (compatible con navegadores móviles modernos como Chrome, Safari y Firefox).  
+* **Base de datos y panel de administración:** **Google Sheets** sincronizado automáticamente para el cálculo de totales, registro de transacciones y visualización privada del administrador.  
+* **Almacenamiento de comprobantes:** **Google Drive** para el resguardo y previsualización de las capturas de pantalla o archivos PDF adjuntos por los clientes.
+
+---
+
+# Conclusión
+
+La implementación de este desarrollo de software representa una solución práctica y realista para modernizar el sistema de cobro actual en la tienda informal del Tecnológico de Software. A través de una planificación estructurada, logramos definir una aplicación web accesible mediante código QR que facilita las transferencias interbancarias por montos exactos. De esta manera, se ofrece una alternativa cómoda para los clientes sin efectivo, se desalienta el abuso del sistema de honor y se brinda al administrador un registro centralizado y organizado para el control de sus ventas.
